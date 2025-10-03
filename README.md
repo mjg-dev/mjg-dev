@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I’m Matt 👋
 
-<!--
-**mjg-dev/mjg-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Senior Software Developer with 20 years of experience building scalable web applications.  
+My focus areas include:
 
-Here are some ideas to get you started:
+- **Backend Development**: PHP (Laravel, Symfony, CodeIgniter), REST API design, MySQL  
+- **Frontend Development**: JavaScript (ES6+), Vue.js, React, jQuery  
+- **DevOps & Infrastructure**: Docker, Nginx, AWS  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working on SaaS applications, solving complex business problems, and mentoring other developers.  
+
+---
+📌 This GitHub is primarily used for professional collaboration and technical evaluations.  
